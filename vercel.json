@@ -9,7 +9,7 @@
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "mydemo/wsgi.py"
+      "dest": "/$1"
     }
   ]
 }
