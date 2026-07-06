@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 """
 WSGI config for mydemo project.
 
@@ -15,7 +15,7 @@ from django.core.wsgi import get_wsgi_application
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'mydemo.settings')
 
 application = get_wsgi_application()
-=======
+
 """
 WSGI config for mydemo project.
 
@@ -32,4 +32,4 @@ from django.core.wsgi import get_wsgi_application
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'mydemo.settings')
 
 application = get_wsgi_application()
->>>>>>> 6a158569d7aa7faf86517b5beeef74bbef65fe87
+

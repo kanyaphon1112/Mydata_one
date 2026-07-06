@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 """
 Django settings for mydemo project.
 
@@ -118,7 +118,7 @@ USE_TZ = True
 
 STATIC_URL = '/static/'
 STATIC_ROOT = BASE_DIR / 'staticfiles'
-=======
+
 """
 Django settings for mydemo project.
 
@@ -238,4 +238,3 @@ USE_TZ = True
 
 STATIC_URL = '/static/'
 STATIC_ROOT = BASE_DIR / 'staticfiles'
->>>>>>> 6a158569d7aa7faf86517b5beeef74bbef65fe87
