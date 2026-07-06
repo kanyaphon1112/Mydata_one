@@ -3,7 +3,11 @@
   "builds": [
     {
       "src": "Dockerfile",
+<<<<<<< HEAD
       "use": "@vercel/python"
+=======
+      "use": "@vercel/docker"
+>>>>>>> 6a158569d7aa7faf86517b5beeef74bbef65fe87
     }
   ],
   "routes": [
@@ -12,4 +16,8 @@
       "dest": "/$1"
     }
   ]
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 6a158569d7aa7faf86517b5beeef74bbef65fe87
