@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 """
 URL configuration for mydemo project.
 
@@ -21,7 +21,7 @@ from django.urls import path
 urlpatterns = [
     path('admin/', admin.site.urls),
 ]
-=======
+
 """
 URL configuration for mydemo project.
 
@@ -44,4 +44,3 @@ from django.urls import path
 urlpatterns = [
     path('admin/', admin.site.urls),
 ]
->>>>>>> 6a158569d7aa7faf86517b5beeef74bbef65fe87
