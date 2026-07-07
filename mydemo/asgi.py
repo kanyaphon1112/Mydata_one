@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 """
 ASGI config for mydemo project.
 
@@ -15,7 +14,6 @@ from django.core.asgi import get_asgi_application
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'mydemo.settings')
 
 application = get_asgi_application()
-=======
 """
 ASGI config for mydemo project.
 
@@ -32,4 +30,3 @@ from django.core.asgi import get_asgi_application
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'mydemo.settings')
 
 application = get_asgi_application()
->>>>>>> 6a158569d7aa7faf86517b5beeef74bbef65fe87
